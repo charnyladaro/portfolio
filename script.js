@@ -1,6 +1,6 @@
 /* ============================================================
    Charnyl Adaro — Pentester Portfolio
-   Navigation, reveal animations, writeup filters, copy buttons.
+   Navigation, reveal animations, scroll state, footer year.
    ============================================================ */
 
 (function () {
@@ -99,123 +99,6 @@
         revealItems.forEach(function (item) {
             item.classList.add('reveal');
             revealObserver.observe(item);
-        });
-    }
-
-    /* ---------- Writeup filters ---------- */
-
-    var filterButtons = doc.querySelectorAll('.filter-btn');
-    var writeupCards = doc.querySelectorAll('#writeupGrid .writeup-card');
-    var emptyState = doc.getElementById('emptyState');
-
-    if (filterButtons.length && writeupCards.length) {
-        filterButtons.forEach(function (button) {
-            button.addEventListener('click', function () {
-                var filter = button.getAttribute('data-filter');
-
-                filterButtons.forEach(function (other) {
-                    other.classList.toggle('active', other === button);
-                });
-
-                var visible = 0;
-                writeupCards.forEach(function (card) {
-                    var difficulty = card.getAttribute('data-difficulty') || '';
-                    var os = card.getAttribute('data-os') || '';
-                    var show = filter === 'all' || difficulty === filter || os === filter;
-                    card.hidden = !show;
-                    if (show) visible++;
-                });
-
-                if (emptyState) emptyState.hidden = visible !== 0;
-            });
-        });
-    }
-
-    /* ---------- Copy code buttons ---------- */
-
-    var pres = doc.querySelectorAll('.prose pre');
-
-    pres.forEach(function (pre) {
-        var wrap = doc.createElement('div');
-        wrap.className = 'code-wrap';
-        pre.parentNode.insertBefore(wrap, pre);
-        wrap.appendChild(pre);
-
-        var button = doc.createElement('button');
-        button.type = 'button';
-        button.className = 'copy-btn';
-        button.textContent = 'copy';
-        button.setAttribute('aria-label', 'Copy code block');
-        wrap.appendChild(button);
-
-        button.addEventListener('click', function () {
-            var code = pre.querySelector('code');
-            var text = code ? code.innerText : pre.innerText;
-
-            function done() {
-                button.textContent = 'copied';
-                button.classList.add('copied');
-                window.setTimeout(function () {
-                    button.textContent = 'copy';
-                    button.classList.remove('copied');
-                }, 1600);
-            }
-
-            if (navigator.clipboard && window.isSecureContext) {
-                navigator.clipboard.writeText(text).then(done).catch(fallback);
-            } else {
-                fallback();
-            }
-
-            function fallback() {
-                var area = doc.createElement('textarea');
-                area.value = text;
-                area.style.position = 'fixed';
-                area.style.opacity = '0';
-                doc.body.appendChild(area);
-                area.select();
-                try { doc.execCommand('copy'); done(); } catch (error) { /* no-op */ }
-                doc.body.removeChild(area);
-            }
-        });
-    });
-
-    /* ---------- TOC active state ---------- */
-
-    var tocLinks = doc.querySelectorAll('.toc-box a');
-    var prose = doc.querySelector('.prose');
-    var tocBox = doc.querySelector('.toc-box');
-
-    // On narrow screens the TOC sits above the article; keep it collapsed.
-    if (tocBox) {
-        var narrow = window.matchMedia('(max-width: 1080px)');
-        var syncToc = function () {
-            if (narrow.matches) tocBox.removeAttribute('open');
-            else tocBox.setAttribute('open', '');
-        };
-        syncToc();
-        if (narrow.addEventListener) narrow.addEventListener('change', syncToc);
-    }
-
-    if (tocLinks.length && prose && 'IntersectionObserver' in window) {
-        var headingMap = {};
-        tocLinks.forEach(function (link) {
-            var id = (link.getAttribute('href') || '').replace('#', '');
-            var heading = doc.getElementById(id);
-            if (heading) headingMap[id] = link;
-        });
-
-        var tocObserver = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-                if (!entry.isIntersecting) return;
-                tocLinks.forEach(function (link) { link.classList.remove('active'); });
-                var active = headingMap[entry.target.id];
-                if (active) active.classList.add('active');
-            });
-        }, { rootMargin: '-90px 0px -70% 0px', threshold: 0 });
-
-        Object.keys(headingMap).forEach(function (id) {
-            tocObserver.observe(doc.getElementById(id));
         });
     }
 
