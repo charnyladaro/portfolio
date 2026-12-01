@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy this file to ~/.config/charnyl-portfolio/redactions.json and replace the example with exact secret -> placeholder pairs. Keep the real file outside the portfolio repo and chmod 600.",
+  "EXAMPLE_SECRET_VALUE": "[REDACTED]"
+}

@@ -1,574 +1,725 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Charnyl Adaro - Digital Security Lead</title>
-    <meta
-      name="description"
-      content="Charnyl Adaro — Digital Security Lead and Computer Engineer specializing in penetration testing, vulnerability assessment, and security for Japanese clients."
-    />
+    <title>Charnyl Adaro — Penetration Tester &amp; Offensive Security</title>
+    <meta name="description" content="Charnyl Adaro — penetration tester and offensive security engineer. Web, API, Active Directory, and Linux/Windows privilege escalation. Hack The Box writeups, projects, and contact." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Charnyl Adaro - Digital Security Lead" />
-    <meta
-      property="og:description"
-      content="Penetration testing, vulnerability assessment, and security leadership for international clients."
-    />
+    <meta property="og:title" content="Charnyl Adaro — Penetration Tester" />
+    <meta property="og:description" content="I find the paths attackers take — web, API, Active Directory, Linux and Windows. HTB writeups and offensive security work." />
     <meta property="og:url" content="https://charnyladaro.github.io/portfolio/" />
-    <meta
-      property="og:image"
-      content="https://charnyladaro.github.io/portfolio/assets/profile-pic.png"
-    />
+    <meta property="og:image" content="https://charnyladaro.github.io/portfolio/assets/profile-pic.png" />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/png" href="./assets/cha-logo.png" />
     <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-  </head>
-  <body>
-    <!-- Animated Background -->
-    <div class="bg-animation">
-      <div class="cube"></div>
-      <div class="cube"></div>
-      <div class="cube"></div>
-      <div class="cube"></div>
-      <div class="cube"></div>
-    </div>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
 
     <!-- Navigation -->
-    <nav class="navbar">
-      <div class="nav-container">
-        <div class="logo">
-          <img src="./assets/cha-logo.png" alt="Charnyl Adaro" />
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo" aria-label="Charnyl Adaro — home">
+                <span class="logo-mark">&gt;_</span>
+                <span class="logo-name">charnyl<span class="logo-dim">.adaro</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">about</a></li>
+                <li><a href="#skills" class="nav-link">skills</a></li>
+                <li><a href="#experience" class="nav-link">experience</a></li>
+                <li><a href="#writeups" class="nav-link">writeups</a></li>
+                <li><a href="#certifications" class="nav-link">certs</a></li>
+                <li><a href="#contact" class="nav-link">contact</a></li>
+                <li><a href="#contact" class="nav-cta">hire me</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
-        <ul class="nav-links">
-          <li><a href="#home" class="nav-link active">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#certificates" class="nav-link">Certificates</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        <button
-          class="hamburger"
-          type="button"
-          aria-label="Toggle navigation menu"
-          aria-expanded="false"
-          onclick="toggleMenu()"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <div class="hello-badge"><span>👋</span> Hello, I'm</div>
-          <h1 class="hero-title">
-            <span class="gradient-text">Charnyl Adaro</span>
-          </h1>
-          <h2 class="hero-subtitle">
-            Digital Security Lead & Computer Engineer
-          </h2>
-          <p class="hero-description">
-            Leading cybersecurity teams in protecting digital systems through
-            ethical hacking, penetration testing, and innovative security
-            solutions. Specializing in working with international clients in
-            Japanese business environments.
-          </p>
-          <div class="hero-buttons">
-            <a
-              href="./assets/Charnyl Adaro.pdf"
-              class="btn btn-primary"
-              download
-            >
-              <i class="fas fa-download"></i> Download CV
-            </a>
-            <a href="#contact" class="btn btn-secondary">
-              <i class="fas fa-envelope"></i> Get in Touch
-            </a>
-          </div>
-          <div class="hero-socials">
-            <a
-              href="https://linkedin.com/in/charnyladaro"
-              target="_blank" rel="noopener noreferrer"
-              class="social-icon" aria-label="LinkedIn">
-              <i class="fab fa-linkedin"></i>
-            </a>
-            <a
-              href="https://github.com/charnyladaro"
-              target="_blank" rel="noopener noreferrer"
-              class="social-icon" aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-            <a href="mailto:charnyladaro@gmail.com" class="social-icon" aria-label="Email">
-              <i class="fas fa-envelope"></i>
-            </a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <div class="profile-card">
-            <img
-              src="./assets/profile-pic.webp"
-              alt="Charnyl Adaro"
-              width="800"
-              height="800"
-              class="profile-img"
-            />
-            <div class="profile-ring"></div>
-            <div class="profile-ring-2"></div>
-          </div>
-        </div>
-      </div>
-      <div class="scroll-indicator">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Get To Know More</span>
-          <h2 class="section-title">
-            About <span class="gradient-text">Me</span>
-          </h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="stat-card">
-            <div class="stat-icon">
-              <i class="fas fa-shield-alt"></i>
-            </div>
-            <h3>4+ Years</h3>
-            <p>Digital Security Experience</p>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-icon">
-              <i class="fas fa-graduation-cap"></i>
-            </div>
-            <h3>B.Sc.</h3>
-            <p>Computer Engineering</p>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-icon">
-              <i class="fas fa-language"></i>
-            </div>
-            <h3>🇯🇵 JLPT N3</h3>
-            <p>Japanese Certified</p>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-icon">
-              <i class="fas fa-certificate"></i>
-            </div>
-            <h3>4+ Certs</h3>
-            <p>Industry Certifications</p>
-          </div>
-        </div>
-
-        <div class="about-content-box">
-          <p class="about-text">
-            Computer Engineer and Digital Security Lead with extensive
-            experience in cybersecurity, vulnerability assessments, and
-            technical support. I excel at leading security teams, implementing
-            robust security measures, and collaborating with international
-            clients, particularly in Japanese business settings. My passion lies
-            in protecting digital systems through ethical hacking, penetration
-            testing, and continuous security improvement.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">My Journey</span>
-          <h2 class="section-title">
-            Professional <span class="gradient-text">Experience</span>
-          </h2>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item" data-aos="fade-up">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Dec 2024 - Present</span>
-              <h3>Digital Security Lead</h3>
-              <h4>TMJPBPO Services Inc.</h4>
-              <ul>
-                <li>
-                  <i class="fas fa-check-circle"></i> Lead security engineering
-                  teams and enforce security policies
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Develop and manage
-                  cybersecurity strategies to prevent attacks
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Analyze security risks and
-                  recommend safer solutions
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Coordinate with Japanese
-                  clients on detailed project content
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Review digital security
-                  engineers' work before client delivery
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item" data-aos="fade-up">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Aug 2023 - Nov 2024</span>
-              <h3>Digital Security Engineer</h3>
-              <h4>TMJPBPO Services Inc.</h4>
-              <ul>
-                <li>
-                  <i class="fas fa-check-circle"></i> Monitor and analyze
-                  systems to identify security issues
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Perform automated security
-                  diagnostics using VEX
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Verify VEX results with
-                  Burp Suite for accuracy
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Check security of Japanese
-                  websites, APIs, and servers
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item" data-aos="fade-up">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">Jun 2021 - Aug 2023</span>
-              <h3>Technical Support Representative</h3>
-              <h4>TMJPBPO Services Inc.</h4>
-              <ul>
-                <li>
-                  <i class="fas fa-check-circle"></i> Provide technical support
-                  and troubleshooting assistance
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Assist with network
-                  configuration and security concerns
-                </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Translate documents
-                  between Japanese and English
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">What I Know</span>
-          <h2 class="section-title">
-            Technical <span class="gradient-text">Skills</span>
-          </h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-category" data-aos="fade-up">
-            <div class="skill-icon">
-              <i class="fas fa-shield-virus"></i>
-            </div>
-            <h3>Security Tools</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">Burp Suite</span>
-              <span class="skill-tag">VEX</span>
-              <span class="skill-tag">OWASP ZAP</span>
-              <span class="skill-tag">NMAP</span>
-              <span class="skill-tag">Metasploit</span>
-              <span class="skill-tag">Kali Linux</span>
-              <span class="skill-tag">Parrot OS</span>
-            </div>
-          </div>
-
-          <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-            <div class="skill-icon">
-              <i class="fas fa-code"></i>
-            </div>
-            <h3>Programming</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">PHP</span>
-              <span class="skill-tag">SQL</span>
-              <span class="skill-tag">HTML/CSS</span>
-            </div>
-          </div>
-
-          <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-            <div class="skill-icon">
-              <i class="fas fa-server"></i>
-            </div>
-            <h3>Operating Systems</h3>
-            <div class="skill-tags">
-              <span class="skill-tag">Windows Server</span>
-              <span class="skill-tag">Linux</span>
-              <span class="skill-tag">Windows</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certificates Section -->
-    <section id="certificates" class="certificates">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Achievements</span>
-          <h2 class="section-title">
-            Certificates & <span class="gradient-text">Badges</span>
-          </h2>
-        </div>
-
-        <div class="certificates-grid">
-          <div class="cert-card" data-aos="zoom-in">
-            <div class="cert-image">
-              <img loading="lazy"
-                src="./assets/certificates/ethical-hacker.png"
-                alt="Ethical Hacker"
-              />
-              <div class="cert-overlay">
-                <a
-                  href="https://www.credly.com/badges/56c0cda2-d8f5-43a1-9ee8-72d918d62c40/public_url"
-                  target="_blank" rel="noopener noreferrer"
-                  class="cert-btn"
-                >
-                  <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-              </div>
-            </div>
-            <h3>Cisco Ethical Hacker</h3>
-          </div>
-
-          <div class="cert-card" data-aos="zoom-in" data-aos-delay="100">
-            <div class="cert-image">
-              <img loading="lazy" src="./assets/certificates/isc2-candidate.png" alt="ISC2" />
-              <div class="cert-overlay">
-                <a
-                  href="https://www.credly.com/badges/5d853a7a-54a2-48dc-ad77-08c12a4493b9/public_url"
-                  target="_blank" rel="noopener noreferrer"
-                  class="cert-btn"
-                >
-                  <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-              </div>
-            </div>
-            <h3>ISC2 Candidate</h3>
-          </div>
-
-          <div class="cert-card" data-aos="zoom-in" data-aos-delay="200">
-            <div class="cert-image">
-              <img loading="lazy"
-                src="./assets/certificates/web-development-fundamentals.png"
-                alt="Web Dev"
-              />
-              <div class="cert-overlay">
-                <a
-                  href="https://www.credly.com/badges/236d7d72-8243-4a26-abc5-8782d6e9b45c/public_url"
-                  target="_blank" rel="noopener noreferrer"
-                  class="cert-btn"
-                >
-                  <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-              </div>
-            </div>
-            <h3>Web Development Fundamentals</h3>
-          </div>
-
-          <div class="cert-card" data-aos="zoom-in" data-aos-delay="300">
-            <div class="cert-image">
-              <img loading="lazy" src="./assets/certificates/Testdome.png" alt="TestDome" />
-              <div class="cert-overlay">
-                <a
-                  href="https://www.testdome.com/certificates/f009a6de03664a68879fd2ad3ad31bf0"
-                  target="_blank" rel="noopener noreferrer"
-                  class="cert-btn"
-                >
-                  <i class="fas fa-external-link-alt"></i> View Certificate
-                </a>
-              </div>
-            </div>
-            <h3>TestDome Certification</h3>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">My Work</span>
-          <h2 class="section-title">
-            Featured <span class="gradient-text">Projects</span>
-          </h2>
-        </div>
-
-        <div class="projects-grid">
-          <div class="project-card" data-aos="fade-up">
-            <div class="project-image">
-              <img
-                loading="lazy"
-                src="./assets/projects/pentestlab.webp"
-                alt="Hacking Labs penetration testing environment"
-              />
-              <div class="project-overlay">
-                <div class="project-tags">
-                  <span>Penetration Testing</span>
-                  <span>API Security</span>
+    <main id="main">
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        CPTS in progress · penetration testing
+                    </div>
+                    <h1>Charnyl <span class="accent">Adaro</span></h1>
+                    <p class="hero-role">
+                        Penetration Tester <span class="slash">/</span> Offensive Security
+                    </p>
+                    <p class="hero-desc">
+                        I find the paths attackers take — through <strong>web apps</strong>,
+                        <strong>APIs</strong>, <strong>Active Directory</strong>, and
+                        <strong>Linux/Windows internals</strong> — then help teams close them.
+                        4+ years in security assessment, leading a team that delivers
+                        penetration tests for Japanese clients.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="writeups.html" class="btn btn-primary">
+                            <i class="fas fa-terminal"></i> Read the HTB writeups
+                        </a>
+                        <a href="./assets/Charnyl Adaro.pdf" class="btn btn-ghost" download>
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://linkedin.com/in/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:charnyladaro@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        <span class="sep" aria-hidden="true"></span>
+                        <span class="hero-meta">Calamba, PH · UTC+8</span>
+                    </div>
                 </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <h3>Hacking Labs</h3>
-              <p>
-                Penetration testing lab environment for security research,
-                web and API vulnerability assessment
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/charnyladaro/pentestlab"
-                  target="_blank" rel="noopener noreferrer"
-                  class="project-link"
-                >
-                  <i class="fab fa-github"></i> GitHub
-                </a>
-              </div>
-            </div>
-          </div>
 
-          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-            <div class="project-image">
-              <img
-                loading="lazy"
-                src="./assets/projects/excel-time-tracker.jpg"
-                alt="VBA Time Tracker"
-              />
-              <div class="project-overlay">
-                <div class="project-tags">
-                  <span>VBA</span>
-                  <span>Automation</span>
+                <div class="terminal-wrap" aria-label="Terminal profile card">
+                    <div class="terminal">
+                        <div class="terminal-bar">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="terminal-title">charnyl@offsec — zsh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">whoami</span></div>
+                            <span class="t-out">charnyl adaro <span class="t-comment"># pentester · security lead</span></span>
+                            <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">cat focus.json</span></div>
+                            <span class="t-out">{</span>
+                            <span class="t-out">&nbsp;&nbsp;<span class="t-key">"domains"</span>: [<span class="t-val">"web"</span>, <span class="t-val">"api"</span>, <span class="t-val">"active directory"</span>],</span>
+                            <span class="t-out">&nbsp;&nbsp;<span class="t-key">"platforms"</span>: [<span class="t-val">"linux"</span>, <span class="t-val">"windows"</span>],</span>
+                            <span class="t-out">&nbsp;&nbsp;<span class="t-key">"studying"</span>: <span class="t-val">"CPTS"</span>,</span>
+                            <span class="t-out">&nbsp;&nbsp;<span class="t-key">"htb_writeups"</span>: <span class="t-val">5</span>,</span>
+                            <span class="t-out">&nbsp;&nbsp;<span class="t-key">"hard_or_insane"</span>: <span class="t-val">4</span></span>
+                            <span class="t-out">}</span>
+                            <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">htb --recent</span></div>
+                            <span class="t-out"><span class="t-ok">[+]</span> takeoff <span class="t-comment">hard · linux</span></span>
+                            <span class="t-out"><span class="t-ok">[+]</span> blocksynergy <span class="t-comment">insane · linux</span></span>
+                            <span class="t-out"><span class="t-ok">[+]</span> scaffold <span class="t-comment">hard · windows/ad</span></span>
+                            <span class="t-out"><span class="t-ok">[+]</span> cohort <span class="t-comment">easy · linux</span></span>
+                            <span class="t-out"><span class="t-ok">[+]</span> autopilot <span class="t-comment">insane · windows/ad</span></span>
+                            <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">./next_target.sh</span><span class="t-cursor" aria-hidden="true"></span></div>
+                        </div>
+                    </div>
                 </div>
-              </div>
             </div>
-            <div class="project-info">
-              <h3>VBA Time Tracker</h3>
-              <p>
-                Excel-based time tracking application built with VBA for
-                efficient project management
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/charnyladaro/Excel_Time_tracker"
-                  target="_blank" rel="noopener noreferrer"
-                  class="project-link"
-                >
-                  <i class="fab fa-github"></i> GitHub
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Let's Connect</span>
-          <h2 class="section-title">
-            Get In <span class="gradient-text">Touch</span>
-          </h2>
+        <!-- Stats -->
+        <div class="stats" aria-label="Quick statistics">
+            <div class="container stats-grid">
+                <div class="stat">
+                    <div class="stat-num">05</div>
+                    <div class="stat-label">HTB boxes documented</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num">04</div>
+                    <div class="stat-label">Hard / Insane boxes</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num">02</div>
+                    <div class="stat-label">OS families — Linux &amp; Windows</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-num">4+</div>
+                    <div class="stat-label">Years in security</div>
+                </div>
+            </div>
         </div>
 
-        <div class="contact-content">
-          <p class="contact-subtitle">
-            Feel free to reach out for collaboration, security consultations, or
-            just to connect!
-          </p>
-
-          <div class="contact-grid">
-            <div class="contact-card" data-aos="fade-up">
-              <div class="contact-icon">
-                <i class="fas fa-envelope"></i>
-              </div>
-              <h3>Email</h3>
-              <a href="mailto:charnyladaro@gmail.com">charnyladaro@gmail.com</a>
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">01 — about</span>
+                    <h2 class="title">Offensive security, <span class="accent">defender's mindset</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-copy">
+                        <p>
+                            I'm a Computer Engineer and Digital Security Lead based in the Philippines.
+                            My day job is leading security engineers through vulnerability assessments
+                            for Japanese clients — reviewing findings, validating automated scanner
+                            output with manual testing in Burp Suite, and signing off before delivery.
+                            My nights are spent in Hack The Box labs, chaining real-world primitives
+                            from foothold to domain admin.
+                        </p>
+                        <p>
+                            I like the part of the job where the scanner stops and the thinking starts:
+                            a response header that doesn't match the framework, a render path that
+                            behaves differently from the browser, a writable directory sitting next
+                            to a root-owned cron job. That's where the interesting bugs live.
+                        </p>
+                        <p>
+                            Every box I own gets written up. Not just the winning path — the dead ends,
+                            the version-specific twists, and the <span class="highlight">why</span>
+                            behind each step. If I can't explain it, I don't understand it yet.
+                        </p>
+                    </div>
+                    <aside class="facts" aria-label="Quick facts">
+                        <div class="facts-profile">
+                            <img src="./assets/profile-pic.webp" alt="Charnyl Adaro" width="56" height="56" />
+                            <div>
+                                <strong>Charnyl Adaro</strong>
+                                <span>penetration tester</span>
+                            </div>
+                        </div>
+                        <h3>// quick_facts</h3>
+                        <div class="fact">
+                            <span class="fact-k">Role</span>
+                            <span class="fact-v">Digital Security Lead<br />&amp; Penetration Tester</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-k">Location</span>
+                            <span class="fact-v">Calamba, Laguna, PH</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-k">Languages</span>
+                            <span class="fact-v">English · Japanese (JLPT N3)</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-k">Education</span>
+                            <span class="fact-v">B.Sc. Computer Engineering</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-k">Focus</span>
+                            <span class="fact-v">Web · API · AD · Priv Esc</span>
+                        </div>
+                        <div class="fact">
+                            <span class="fact-k">Currently</span>
+                            <span class="fact-v">CPTS certification · HTB Seasons 11–12</span>
+                        </div>
+                    </aside>
+                </div>
             </div>
+        </section>
 
-            <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
-              <div class="contact-icon">
-                <i class="fab fa-linkedin"></i>
-              </div>
-              <h3>LinkedIn</h3>
-              <a href="https://linkedin.com/in/charnyladaro" target="_blank" rel="noopener noreferrer"
-                >Connect with me</a
-              >
+        <!-- Skills -->
+        <section id="skills" class="section section--alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">02 — toolkit</span>
+                    <h2 class="title">Technical <span class="accent">skills</span></h2>
+                    <p class="lede">
+                        The tools change with the target. The methodology doesn't: enumerate,
+                        validate, exploit, escalate, document, clean up.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-bug"></i></div>
+                        <h3>Offensive tooling</h3>
+                        <p class="skill-note">Enumeration, exploitation, credential attacks, pivoting.</p>
+                        <div class="tags">
+                            <span class="tag">Burp Suite</span>
+                            <span class="tag">Nmap</span>
+                            <span class="tag">Metasploit</span>
+                            <span class="tag">ffuf</span>
+                            <span class="tag">Feroxbuster</span>
+                            <span class="tag">sqlmap</span>
+                            <span class="tag">Hydra</span>
+                            <span class="tag">Hashcat</span>
+                            <span class="tag">John</span>
+                            <span class="tag">Responder</span>
+                            <span class="tag">NetExec</span>
+                            <span class="tag">Impacket</span>
+                            <span class="tag">Chisel</span>
+                            <span class="tag">Wireshark</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Web &amp; API</h3>
+                        <p class="skill-note">Application-layer bugs and the business logic around them.</p>
+                        <div class="tags">
+                            <span class="tag">OWASP Top 10</span>
+                            <span class="tag">OWASP WSTG</span>
+                            <span class="tag">SSRF</span>
+                            <span class="tag">SSTI</span>
+                            <span class="tag">XXE</span>
+                            <span class="tag">IDOR</span>
+                            <span class="tag">SQLi</span>
+                            <span class="tag">XSS</span>
+                            <span class="tag">JWT / OAuth</span>
+                            <span class="tag">Race conditions</span>
+                            <span class="tag">Auth bypass</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-sitemap"></i></div>
+                        <h3>Active Directory</h3>
+                        <p class="skill-note">Identity is usually the shortest path to the crown jewels.</p>
+                        <div class="tags">
+                            <span class="tag">Kerberos</span>
+                            <span class="tag">ACL abuse</span>
+                            <span class="tag">ADCS / ESC</span>
+                            <span class="tag">DCSync</span>
+                            <span class="tag">NTLM relay</span>
+                            <span class="tag">Token impersonation</span>
+                            <span class="tag">BloodHound</span>
+                            <span class="tag">Certipy</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-server"></i></div>
+                        <h3>Systems &amp; code</h3>
+                        <p class="skill-note">Reading code, building payloads, living off the land.</p>
+                        <div class="tags">
+                            <span class="tag">Linux</span>
+                            <span class="tag">Windows Server</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Bash</span>
+                            <span class="tag">PowerShell</span>
+                            <span class="tag">C#</span>
+                            <span class="tag">Go</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-clipboard-check"></i></div>
+                        <h3>Methodology</h3>
+                        <p class="skill-note">Findings are only useful if a client can act on them.</p>
+                        <div class="tags">
+                            <span class="tag">PTES</span>
+                            <span class="tag">MITRE ATT&amp;CK</span>
+                            <span class="tag">Recon</span>
+                            <span class="tag">Exploitation</span>
+                            <span class="tag">Privilege escalation</span>
+                            <span class="tag">Lateral movement</span>
+                            <span class="tag">Cleanup</span>
+                            <span class="tag">Reporting</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Defensive context</h3>
+                        <p class="skill-note">I test like an attacker and report like a defender.</p>
+                        <div class="tags">
+                            <span class="tag">Vulnerability assessment</span>
+                            <span class="tag">VEX validation</span>
+                            <span class="tag">Risk analysis</span>
+                            <span class="tag">Remediation guidance</span>
+                            <span class="tag">Security policies</span>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
-              <div class="contact-icon">
-                <i class="fas fa-map-marker-alt"></i>
-              </div>
-              <h3>Location</h3>
-              <p>Calamba, Laguna, Philippines</p>
+        <!-- Experience -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">03 — experience</span>
+                    <h2 class="title">Where I've <span class="accent">worked</span></h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="tl-item" data-reveal>
+                        <div class="tl-dot"></div>
+                        <div class="tl-card">
+                            <div class="tl-top">
+                                <span class="tl-date">dec 2024 — present</span>
+                            </div>
+                            <h3>Digital Security Lead</h3>
+                            <p class="tl-company">TMJPBPO Services Inc.</p>
+                            <ul>
+                                <li>Lead a team of security engineers and own the quality bar for client-facing assessments.</li>
+                                <li>Review and validate penetration test findings before delivery to Japanese clients.</li>
+                                <li>Scope web, API, and server assessments; turn technical risk into remediation guidance.</li>
+                                <li>Coordinate directly with Japanese stakeholders on project detail and security requirements.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tl-item" data-reveal>
+                        <div class="tl-dot"></div>
+                        <div class="tl-card">
+                            <div class="tl-top">
+                                <span class="tl-date">aug 2023 — nov 2024</span>
+                            </div>
+                            <h3>Digital Security Engineer</h3>
+                            <p class="tl-company">TMJPBPO Services Inc.</p>
+                            <ul>
+                                <li>Performed vulnerability assessments on Japanese websites, APIs, and servers.</li>
+                                <li>Verified automated VEX scanner findings with manual testing in Burp Suite.</li>
+                                <li>Wrote reproducible findings with evidence, impact, and concrete remediation steps.</li>
+                                <li>Monitored and analyzed systems to identify security issues before they became incidents.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tl-item" data-reveal>
+                        <div class="tl-dot"></div>
+                        <div class="tl-card">
+                            <div class="tl-top">
+                                <span class="tl-date">jun 2021 — aug 2023</span>
+                            </div>
+                            <h3>Technical Support Representative</h3>
+                            <p class="tl-company">TMJPBPO Services Inc.</p>
+                            <ul>
+                                <li>Provided technical support and troubleshooting for international clients.</li>
+                                <li>Assisted with network configuration and security-related concerns.</li>
+                                <li>Translated technical documents between Japanese and English.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <!-- Writeups -->
+        <section id="writeups" class="section section--alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">04 — htb writeups</span>
+                    <h2 class="title">Hack The Box <span class="accent">field notes</span></h2>
+                    <p class="lede">
+                        Five full-box writeups — recon to root. The actual chain, the version-specific
+                        twists, and the dead ends worth remembering. All flags and credentials redacted.
+                    </p>
+                </div>
+
+                <div class="writeups-grid">
+                    <article class="writeup-card" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--hard">hard</span>
+                            <span class="badge badge--os">linux</span>
+                            <span class="badge">season 12</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/takeoff.html">HTB — Takeoff</a></h3>
+                        <p class="wc-summary">
+                            Go SSTI hidden in a PDF render path → env secret leak → forged
+                            gob+HMAC boarding pass → n8n container root → SUID bash across a bind mount.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">SSTI</span>
+                            <span class="tag">HMAC forgery</span>
+                            <span class="tag">n8n</span>
+                            <span class="tag">container escape</span>
+                        </div>
+                        <a href="writeups/takeoff.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--insane">insane</span>
+                            <span class="badge badge--os">linux</span>
+                            <span class="badge">season 11</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/blocksynergy.html">HTB — BlockSynergy</a></h3>
+                        <p class="wc-summary">
+                            Blockchain PoW mining to unlock VIP → SSRF via node tester → command
+                            injection → smart-contract path traversal → TOCTOU race against root.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">SSRF</span>
+                            <span class="tag">command injection</span>
+                            <span class="tag">TOCTOU</span>
+                            <span class="tag">blockchain</span>
+                        </div>
+                        <a href="writeups/blocksynergy.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--hard">hard</span>
+                            <span class="badge badge--os">windows / ad</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/scaffold.html">HTB — Scaffold</a></h3>
+                        <p class="wc-summary">
+                            LDAP description leak → MDT Monitor stored XXE → AD ACL chain → ESC1
+                            via a computer account → Certighost → DC impersonation → DCSync.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">XXE</span>
+                            <span class="tag">ADCS ESC1</span>
+                            <span class="tag">DCSync</span>
+                            <span class="tag">ACL abuse</span>
+                        </div>
+                        <a href="writeups/scaffold.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--easy">easy</span>
+                            <span class="badge badge--os">linux</span>
+                            <span class="badge">season 11</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/cohort.html">HTB — Cohort</a></h3>
+                        <p class="wc-summary">
+                            SSRF blocklist bypass with a decimal IP → hidden marimo vhost →
+                            pre-auth terminal RCE → PackageKit D-Bus TOCTOU to root.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">SSRF</span>
+                            <span class="tag">marimo RCE</span>
+                            <span class="tag">PackageKit</span>
+                            <span class="tag">TOCTOU</span>
+                        </div>
+                        <a href="writeups/cohort.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--insane">insane</span>
+                            <span class="badge badge--os">windows / ad</span>
+                            <span class="badge">season 12</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/autopilot.html">HTB — Autopilot</a></h3>
+                        <p class="wc-summary">
+                            grommunio webmail → PHP execution in Files → Postfix daemon_directory
+                            hijack → S/MIME and session credential harvest → DA token impersonation.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">grommunio</span>
+                            <span class="tag">Postfix hijack</span>
+                            <span class="tag">S/MIME</span>
+                            <span class="tag">token theft</span>
+                        </div>
+                        <a href="writeups/autopilot.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="writeups-cta">
+                    <a href="writeups.html" class="btn btn-ghost">
+                        <i class="fas fa-list"></i> Browse all writeups
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">05 — certifications</span>
+                    <h2 class="title">Certs &amp; <span class="accent">badges</span></h2>
+                </div>
+
+                <div class="cert-progress" data-reveal>
+                    <div class="cert-progress-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="cert-progress-body">
+                        <span class="cert-progress-label">// in_progress</span>
+                        <h3>HTB Certified Penetration Testing Specialist (CPTS)</h3>
+                        <p>
+                            Working through the CPTS path: enumeration, web and API
+                            exploitation, Active Directory, pivoting, and client-ready reporting.
+                        </p>
+                    </div>
+                    <span class="badge badge--medium">in progress</span>
+                </div>
+
+                <div class="certs-grid">
+                    <div class="cert-card">
+                        <div class="cert-img">
+                            <img loading="lazy" src="./assets/certificates/ethical-hacker.png" alt="Cisco Ethical Hacker badge" />
+                            <div class="cert-overlay">
+                                <a href="https://www.credly.com/badges/56c0cda2-d8f5-43a1-9ee8-72d918d62c40/public_url" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> verify
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cert-name">Cisco Ethical Hacker</div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-img">
+                            <img loading="lazy" src="./assets/certificates/isc2-candidate.png" alt="ISC2 Candidate badge" />
+                            <div class="cert-overlay">
+                                <a href="https://www.credly.com/badges/5d853a7a-54a2-48dc-ad77-08c12a4493b9/public_url" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> verify
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cert-name">ISC2 Candidate</div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-img">
+                            <img loading="lazy" src="./assets/certificates/web-development-fundamentals.png" alt="Web Development Fundamentals badge" />
+                            <div class="cert-overlay">
+                                <a href="https://www.credly.com/badges/236d7d72-8243-4a26-abc5-8782d6e9b45c/public_url" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> verify
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cert-name">Web Development Fundamentals</div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-img">
+                            <img loading="lazy" src="./assets/certificates/Testdome.png" alt="TestDome certification badge" />
+                            <div class="cert-overlay">
+                                <a href="https://www.testdome.com/certificates/f009a6de03664a68879fd2ad3ad31bf0" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i> verify
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cert-name">TestDome Certification</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section section--alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">06 — projects</span>
+                    <h2 class="title">Things I've <span class="accent">built</span></h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-img">
+                            <img loading="lazy" src="./assets/projects/pentestlab.webp" alt="Hacking Labs penetration testing environment" />
+                            <div class="project-tags">
+                                <span>pentesting</span>
+                                <span>api security</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>Hacking Labs</h3>
+                            <p>
+                                A personal penetration testing lab for security research,
+                                web and API vulnerability assessment.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/charnyladaro/pentestlab" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i> source
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img project-img--code" aria-hidden="true">
+                            <span>&gt;_</span>
+                            <div class="project-tags">
+                                <span>HTB</span>
+                                <span>writeups</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>HTB Writeup Collection</h3>
+                            <p>
+                                Five full-box Hack The Box writeups covering web, Linux,
+                                Windows, and Active Directory attack paths.
+                            </p>
+                            <div class="project-links">
+                                <a href="writeups.html">
+                                    <i class="fas fa-terminal"></i> browse writeups
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img">
+                            <img loading="lazy" src="./assets/projects/excel-time-tracker.jpg" alt="VBA Time Tracker spreadsheet" />
+                            <div class="project-tags">
+                                <span>VBA</span>
+                                <span>automation</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3>VBA Time Tracker</h3>
+                            <p>
+                                Excel-based time tracking application built with VBA
+                                for efficient project management.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/charnyladaro/Excel_Time_tracker" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github"></i> source
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="label">07 — contact</span>
+                    <h2 class="title">Let's <span class="accent">talk</span></h2>
+                    <p class="lede">
+                        Security assessment, a second pair of eyes on a finding, or just
+                        a conversation about a box — my inbox is open.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <a href="mailto:charnyladaro@gmail.com">charnyladaro@gmail.com</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                        <h3>LinkedIn</h3>
+                        <a href="https://linkedin.com/in/charnyladaro" target="_blank" rel="noopener noreferrer">in/charnyladaro</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/charnyladaro" target="_blank" rel="noopener noreferrer">@charnyladaro</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Location</h3>
+                        <p>Calamba, Laguna, Philippines</p>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <div>
+                        <h3>Have a target that needs a second look?</h3>
+                        <p>Send the scope. I'll tell you what I'd test first.</p>
+                    </div>
+                    <a href="mailto:charnyladaro@gmail.com?subject=Security%20assessment%20inquiry" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Get in touch
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-socials">
-            <a href="https://linkedin.com/in/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i
-            ></a>
-            <a href="https://github.com/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i
-            ></a>
-            <a href="mailto:charnyladaro@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i
-            ></a>
-          </div>
-          <p>&copy; <span id="year">2026</span> Charnyl Adaro. All Rights Reserved.</p>
+        <div class="container footer-inner">
+            <div class="footer-left">
+                &copy; <span id="year">2026</span> <strong>Charnyl Adaro</strong> · built with intent, no frameworks.
+            </div>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:charnyladaro@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
         </div>
-      </div>
     </footer>
 
     <script src="script.js"></script>
-  </body>
+</body>
 </html>

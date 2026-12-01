@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTB Writeups — Charnyl Adaro</title>
+    <meta name="description" content="Hack The Box writeups by Charnyl Adaro — full-box chains across Linux and Windows/Active Directory, from recon to root." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HTB Writeups — Charnyl Adaro" />
+    <meta property="og:description" content="Five full-box Hack The Box writeups — recon to root, with dead ends and lessons." />
+    <meta property="og:url" content="https://charnyladaro.github.io/portfolio/writeups.html" />
+    <meta property="og:image" content="https://charnyladaro.github.io/portfolio/assets/profile-pic.png" />
+    <link rel="icon" type="image/png" href="./assets/cha-logo.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo" aria-label="Charnyl Adaro — home">
+                <span class="logo-mark">&gt;_</span>
+                <span class="logo-name">charnyl<span class="logo-dim">.adaro</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#about" class="nav-link">about</a></li>
+                <li><a href="index.html#skills" class="nav-link">skills</a></li>
+                <li><a href="index.html#experience" class="nav-link">experience</a></li>
+                <li><a href="writeups.html" class="nav-link active">writeups</a></li>
+                <li><a href="index.html#certifications" class="nav-link">certs</a></li>
+                <li><a href="index.html#contact" class="nav-link">contact</a></li>
+                <li><a href="index.html#contact" class="nav-cta">hire me</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+        <header class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">~</a><span>/</span>writeups
+                </div>
+                <span class="label">Hack The Box · field notes</span>
+                <h1>Five boxes. <span class="accent">Five attack chains.</span></h1>
+                <p>
+                    Full writeups from recon to root — the actual path I used, the
+                    version-specific twists, and the dead ends worth remembering. Every
+                    flag, credential, and secret is redacted; the methodology is not.
+                </p>
+            </div>
+        </header>
+
+        <div class="filter-bar">
+            <div class="container filter-inner">
+                <span class="filter-label">filter:</span>
+                <button class="filter-btn active" data-filter="all" type="button">all</button>
+                <button class="filter-btn" data-filter="easy" type="button">easy</button>
+                <button class="filter-btn" data-filter="hard" type="button">hard</button>
+                <button class="filter-btn" data-filter="insane" type="button">insane</button>
+                <button class="filter-btn" data-filter="linux" type="button">linux</button>
+                <button class="filter-btn" data-filter="windows" type="button">windows</button>
+            </div>
+        </div>
+
+        <section class="section" style="padding-top: 3rem;">
+            <div class="container">
+                <div class="writeups-page-grid" id="writeupGrid">
+                    <article class="writeup-card" data-difficulty="hard" data-os="linux" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--hard">hard</span>
+                            <span class="badge badge--os">linux</span>
+                            <span class="badge">season 12</span>
+                            <span class="badge">03 nov 2026</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/takeoff.html">HTB — Takeoff</a></h3>
+                        <p class="wc-summary">
+                            A Go <code>text/template</code> sink that only renders in the PDF boarding
+                            pass, an environment leak that hands over the HMAC key, a byte-identical
+                            gob token forgery, and a container-to-host escape through a non-nosuid
+                            bind mount.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">Go SSTI</span>
+                            <span class="tag">HMAC forgery</span>
+                            <span class="tag">n8n</span>
+                            <span class="tag">container escape</span>
+                            <span class="tag">SUID</span>
+                        </div>
+                        <a href="writeups/takeoff.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-difficulty="insane" data-os="linux" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--insane">insane</span>
+                            <span class="badge badge--os">linux</span>
+                            <span class="badge">season 11</span>
+                            <span class="badge">29 oct 2026</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/blocksynergy.html">HTB — BlockSynergy</a></h3>
+                        <p class="wc-summary">
+                            Mine proof-of-work blocks to unlock a VIP node tester, turn an SSRF
+                            blocklist into a redirector, pivot through command injection and a
+                            smart-contract path traversal, then win a TOCTOU race against root.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">SSRF</span>
+                            <span class="tag">command injection</span>
+                            <span class="tag">path traversal</span>
+                            <span class="tag">TOCTOU</span>
+                            <span class="tag">blockchain</span>
+                        </div>
+                        <a href="writeups/blocksynergy.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-difficulty="hard" data-os="windows" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--hard">hard</span>
+                            <span class="badge badge--os">windows / ad</span>
+                            <span class="badge">25 oct 2026</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/scaffold.html">HTB — Scaffold</a></h3>
+                        <p class="wc-summary">
+                            An LDAP description leak and a stored XXE in MDT Monitor open the door;
+                            an AD ACL chain, ESC1 via a computer account, and Certighost finish the
+                            job with DC impersonation and DCSync.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">LDAP</span>
+                            <span class="tag">XXE</span>
+                            <span class="tag">ADCS ESC1</span>
+                            <span class="tag">Certighost</span>
+                            <span class="tag">DCSync</span>
+                        </div>
+                        <a href="writeups/scaffold.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-difficulty="easy" data-os="linux" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--easy">easy</span>
+                            <span class="badge badge--os">linux</span>
+                            <span class="badge">season 11</span>
+                            <span class="badge">24 oct 2026</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/cohort.html">HTB — Cohort</a></h3>
+                        <p class="wc-summary">
+                            A loopback blocklist that only knows one spelling of localhost, a hidden
+                            marimo notebook with a pre-auth terminal, and a PackageKit D-Bus race
+                            that turns a local user into root.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">SSRF</span>
+                            <span class="tag">CVE-2026-39987</span>
+                            <span class="tag">marimo</span>
+                            <span class="tag">PackageKit</span>
+                            <span class="tag">TOCTOU</span>
+                        </div>
+                        <a href="writeups/cohort.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="writeup-card" data-difficulty="insane" data-os="windows" data-reveal>
+                        <div class="wc-top">
+                            <span class="badge badge--insane">insane</span>
+                            <span class="badge badge--os">windows / ad</span>
+                            <span class="badge">season 12</span>
+                            <span class="badge">23 oct 2026</span>
+                        </div>
+                        <h3 class="wc-title"><a href="writeups/autopilot.html">HTB — Autopilot</a></h3>
+                        <p class="wc-summary">
+                            grommunio webmail to PHP execution in a writable Files directory, a
+                            Postfix <code>daemon_directory</code> hijack to root, credential harvest
+                            from S/MIME and web sessions, then Domain Admin token impersonation.
+                        </p>
+                        <div class="wc-tags">
+                            <span class="tag">grommunio</span>
+                            <span class="tag">Postfix hijack</span>
+                            <span class="tag">S/MIME</span>
+                            <span class="tag">ADCS</span>
+                            <span class="tag">token theft</span>
+                        </div>
+                        <a href="writeups/autopilot.html" class="wc-link">read writeup <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    // no writeups match that filter
+                </div>
+
+                <div class="writeups-cta">
+                    <a href="index.html#contact" class="btn btn-ghost">
+                        <i class="fas fa-envelope"></i> Talk about a finding
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                &copy; <span id="year">2026</span> <strong>Charnyl Adaro</strong> · built with intent, no frameworks.
+            </div>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/charnyladaro" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:charnyladaro@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
